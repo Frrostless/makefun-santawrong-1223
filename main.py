@@ -2,10 +2,11 @@
 import os
 from pathlib import Path
 
-TITLE = "The Elves Unionized at Midnight"
+TITLE = "Dasher Ate the Naughty List, Prancer Followed Cookies"
 ENTRY = (
-    "Ho ho ho — the elves unionized at midnight, so your telescope went to "
-    "a goldfish who had requested, in writing, a better view of the ceiling."
+    "Sorry, kiddo: Dasher ate the naughty list, Prancer followed the smell "
+    "of cookies, and somehow your sister got the drum kit and you got "
+    "dentures."
 )
 
 

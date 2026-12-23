@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/Frrostless/makefun-santawrong-1223/rank.svg)](https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec)
 [![reward](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/Frrostless/makefun-santawrong-1223/reward.svg)](https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec)
 
-The Elves Unionized at Midnight — Santa's funniest excuse for the wrong gift, in one line.
+Dasher Ate the Naughty List, Prancer Followed Cookies — Santa's funniest excuse for the wrong gift, in one line.
 
 ## Run it
 
