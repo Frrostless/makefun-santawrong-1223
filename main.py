@@ -2,10 +2,11 @@
 import os
 from pathlib import Path
 
-TITLE = "Mrs. Claus Labeled 2,000 Boxes 'Contains Destiny'"
+TITLE = "Trade With Your Brother Before He Opens His"
 ENTRY = (
-    "Blame Mrs Claus — she wrapped 2,000 boxes in the same red ribbon, then "
-    "labeled every single one \"fragile: contains destiny\" and went to bed."
+    "Quick, trade with your brother before he opens his — I checked the list "
+    "twice, spelled your names once, and the North Pole has no returns "
+    "desk, only witnesses."
 )
 
 
